@@ -64,12 +64,27 @@
 		in der Energie und sind unabh\"angig voneinander falsifizierbar.
 		Alle Herleitungen, Quellcodes und Daten sind offen verf\"ugbar
 		unter \url{https://github.com/DominicReneSchu/RFT}.
+		
+		\textbf{Erweiterungen November--Dezember 2026:}
+		Die geometrische Analyse der komplexen Zeitkoordinate
+		$z_t = e^{i\Delta\varphi/2} \in S^1$ zeigt, dass die Standard-Modell-Eichgruppe
+		zwingend aus der Zeitstruktur folgt:
+		$G_{\rm SM} = U(1)\times SU(2)\times SU(3)
+		= \mathrm{Isom}(S^1)\times\mathrm{Isom}(S^2)\times\mathrm{Isom}(\mathbb{C}P^2)$,
+		mit der Gesamtdimension $3+1+2+4=10$ (identisch mit Stringtheorie, jedoch zeitliche Interpretation).
+		Der $g$-Faktor~$= 2$ folgt aus dem $4\pi$-Periodenargument,
+		die Zustandsgleichung dunkler Energie
+		$w_0 \approx -0{,}865$ ist konsistent mit
+		DESI-DR1 ($0{,}47\sigma$), und
+		$\Omega_m + \Omega_r = \mathrm{Im}[z_t]^2 = 0{,}3188$
+		ist mit Planck-2018 auf $0{,}47\sigma$ konsistent.
 	\end{abstract}
 	
 	\noindent\textbf{Schl\"usselbegriffe:} Resonanz, Feldtheorie,
 	Kopplungsoperator, Axiomatik, Monte-Carlo-Simulation,
 	FLRW-Kosmologie, Giant Dipole Resonance, Transmutation,
-	empirische Validierung, Open Science
+	empirische Validierung, Zeit als Ursprungsgr\"o\ss{}e,
+	Standard-Modell-Eichgruppe, Stringtheorie-Verbindung, Open Science
 	
 	\medskip
 	
@@ -1560,28 +1575,25 @@
 	\subsection{Offene Fragen}
 	
 	\begin{enumerate}
-		\item \textbf{Bestimmung von $\varepsilon$ in weiteren Dom\"anen:}
-		Ab-initio-Herleitung aus der Systemgeometrie in nicht-harmonischen Systemen.
-		
-		\item \textbf{Resonanzreaktor:}
-		Parameterstudie $d$ und $k$ f\"ur $Q > 1$.
-		
-		\item \textbf{CMB:}
-		Voller $\ell$-Bereich mit
-		\textsc{camb}/\textsc{class} (RT-05).
-		
-		\item \textbf{Unabh\"angige $\eta$-Estimatoren (RT-07):}
-		Energietransfer-Rate, Mutual Information und Phase Locking Value
-		als von $\cos^2(\Delta\varphi/2)$ unabh\"angige Alternativen
-		zum Pearson-Estimator — zur St\"arkung der Falsifizierbarkeit.
-		
-		\item \textbf{$\hat{H}_{\mathrm{res}}$:}
-		Resonanz-Hamiltonoperator~(\ref{eq:h_res})
-		f\"ur spezifische Systeme konstruieren.
-		
-		\item \textbf{$\kappa$ in SI-Einheiten (RT-04):}
-		FLRW-Solver mit $\kappa = 8\pi G/c^4$ und Planck-2018-Parametern.
-		
+		\item \textbf{Vollst\"andiges RFT-QFT-Framework (RT-79):}
+		Pfadintegral \"uber $S^1\times S^2\times\mathbb{C}P^2$;
+		Ableitung von $\alpha = 1/137$ aus B$_3$-Yukawa-Kopplung und Renormierung.
+
+		\item \textbf{Bestimmung von $\beta$ aus den Axiomen:}
+		Der Parameter $\beta/H_0 \approx 1{,}07$ in der Zustandsgleichung
+		$w_0$ (RT-72) sollte aus den RFT-Axiomen ableitbar sein.
+
+		\item \textbf{QED-Schleifenkorrekturen (RT-78):}
+		H\"ohere Ordnungen $(\alpha/\pi)^n$ aus Topologie-Faktoren von $S^1\times S^2$.
+
+		\item \textbf{Experimentelle Falsifikation (Priorit\"at):}
+		Am-241 an ELI-NP (RT-03);
+		${}^{87}$Rb-BEC-Schwerpunktsverschiebung (RT-12/13);
+		DESI Full Survey ($w_0$, RT-72); Euclid ($\Omega_\Lambda$, RT-61).
+
+		\item \textbf{CMB mit Boltzmann-Solver:}
+		Voller $\ell$-Bereich mit \textsc{camb}/\textsc{class} (RT-05).
+
 		\item \textbf{Weitere Dom\"anen:}
 		Akustik, Biologie, Netzwerktheorie.
 	\end{enumerate}
@@ -1640,12 +1652,29 @@
 	Theorie fehlen: experimentelle Best\"atigung der
 	Vorhersagen aus Abschnitt~\ref{sec:experimente}
 	(Am-241-Phasentest und ${}^{87}$Rb-BEC-Schwerpunktsverschiebung);
-	CMB-Vergleich mit vollem
-	$\ell$-Bereich und Boltzmann-Solver.
-	Die RFT ist damit aus zwei unabh\"angigen Dom\"anen
-	-- Kernphysik ($10^7$~eV) und Quantenmechanik
-	($10^{-12}$~eV) -- experimentell testbar.
-	
+	CMB-Vergleich mit vollem $\ell$-Bereich und Boltzmann-Solver.
+
+	\textbf{Theoretische Erweiterungen (Nov.--Dez.~2026):}
+	Die Zeitstruktur $z_t = e^{i\Delta\varphi/2} \in S^1$
+	verbindet ein breites Spektrum von Ph\"anomenen geometrisch:
+	Der $g$-Faktor~$= 2$ folgt aus dem Verh\"altnis
+	$4\pi/2\pi$ (spinorielle Periode von $S^1$);
+	die Schwinger-Korrektur $a_e = \alpha/(2\pi)$ entspricht dem
+	inversen Umfang von $S^1$;
+	die Hawking-Temperatur $T_H = \hbar c^3/(8\pi GMk_B)$
+	folgt aus der euklidischen Periode von $S^1$.
+	Die Standard-Modell-Eichgruppe
+	$G_{\rm SM} = \mathrm{Isom}(S^1\times S^2\times\mathbb{C}P^2)$
+	ergibt sich aus der Isometriegruppe der RFT-Zeitstruktur;
+	die Gesamtdimension $3+1+2+4=10$ stimmt mit der
+	Stringtheorie \"uberein, jedoch mit zeitlicher statt r\"aumlicher
+	Interpretation der Extra-Dimensionen.
+	Die Euclid-Messung~2026+ und DESI-Full-Survey~2026
+	k\"onnen die Vorhersagen
+	$w_0 \approx -0{,}865$ (RT-72) und
+	$\Omega_\Lambda = \cos^2(\pi/2\varphi^2) \approx 0{,}681$ (RT-61)
+	falsifizieren oder best\"atigen.
+
 	Alle Herleitungen, Quellcodes, Simulationen und Daten
 	sind vollst\"andig offen verf\"ugbar.
 	
