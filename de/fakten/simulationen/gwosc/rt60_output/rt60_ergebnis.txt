@@ -1,0 +1,11 @@
+RT-60: Segmentierte Γ(f)-Analyse
+==================================================
+Daten:   128 × 32s = 68.3 min
+f₀ geo   = 49.93 Hz
+f₀ obs   = 22.00 Hz
+ε_mean   = 0.0558 ± 0.1661
+ε₀ (Ω_Λ) = 0.6847
+Abw.     = 3.79σ
+
+Früherer Test (68min, 1 nperseg=16384): 1.99σ
+Dieser Test (128 Seg. à 32s gemittelt):  3.79σ
