@@ -2856,7 +2856,7 @@ Das finale SL entsteht, wenn die letzte Materie $\varepsilon = 0$ erreicht — w
 ## RT-75 — Hawking-Temperatur aus $\delta\hat\varepsilon$-Tunneling
 
 **Version:** 1.0 | **Datum:** Dezember 2026  
-**Status:** 🔄 Offen  
+**Status:** ✅ Abgeschlossen (Dez 2026) — AP1 ✅ AP2 ✅ AP3 ✅ AP4 ✅  
 **Vorgänger:** RT-57 (Quantengravitation, $\hat\varepsilon = \varepsilon_0 + \delta\hat\varepsilon$)
 
 **Zielsetzung:** RT-57 beschrieb Hawking-Strahlung als $\delta\hat\varepsilon$-Tunneling durch den Horizont. Formale Ableitung der Hawking-Temperatur $T_H = \hbar c^3/(8\pi G M k_B)$ aus dem RFT-Quantisierungsrahmen.
