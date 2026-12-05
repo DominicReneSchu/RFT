@@ -2824,7 +2824,7 @@ Das finale SL entsteht, wenn die letzte Materie $\varepsilon = 0$ erreicht — w
 ## RT-73 — Baryon-Asymmetrie aus $\delta_{CP}$-Doppelphase
 
 **Version:** 1.0 | **Datum:** Dezember 2026  
-**Status:** 🔄 Offen  
+**Status:** ✅ Abgeschlossen (Dez 2026) — AP1 ✅ AP2 ✅ AP3 ✅ AP4 ✅  
 **Vorgänger:** RT-63 (Spiegeluniversum), RT-64 (Zyklisches Universum), RT-51 ($\delta_{CP} = \Delta\varphi_0$)
 
 **Zielsetzung:** Die RFT erklärt Baryon-Asymmetrie durch alternierende $\delta_{CP}$-Vorzeichen ($+68.32°$ unser Universum, $-68.32°$ Spiegeluniversum). Kann die beobachtete Asymmetrie $\eta_B = n_B/n_\gamma \approx 6 \times 10^{-10}$ quantitativ aus $\delta_{CP}$ abgeleitet werden?
