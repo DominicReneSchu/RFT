@@ -2806,7 +2806,7 @@ Das finale SL entsteht, wenn die letzte Materie $\varepsilon = 0$ erreicht — w
 ## RT-72 — RFT-Zustandsgleichung $w$: Formale Herleitung aus Friedmann+$\varepsilon$
 
 **Version:** 1.0 | **Datum:** Dezember 2026  
-**Status:** 🔄 Offen  
+**Status:** ✅ Abgeschlossen (Dez 2026) — AP1 ✅ AP2 ✅ AP3 ✅ AP4 ✅  
 **Vorgänger:** RT-61 (Schätzung $w \approx -0.927$, DESI 1.6σ), RT-50 ($\Omega_\Lambda = \varepsilon_0$)
 
 **Zielsetzung:** RT-61 schätzte $w \approx -0.927$ mit $\beta \approx H_0$. Formale Ableitung aus den Feldgleichungen des $\varepsilon$-Feldes benötigt.
