@@ -2716,3 +2716,162 @@ Das finale SL entsteht, wenn die letzte Materie $\varepsilon = 0$ erreicht — w
 **Kerndokument:** `de/fakten/theorie/rt67_ende_informationsraum.md`
 
 ---
+
+## RT-68 — Warp-Lücke: Reduktion der 12-OOM-Lücke durch Phasenkaskaden
+
+**Version:** 1.0 | **Datum:** Dezember 2026  
+**Status:** 🔄 Offen  
+**Vorgänger:** RT-43 (Analytische Warpmetrik, Lücke ~12 OOM dokumentiert)
+
+**Zielsetzung:** RT-43 zeigte: kein Physikverbot, aber ~12 Größenordnungen Energielücke zur Schwelle. Kann diese durch RFT-interne Mechanismen reduziert werden?
+
+**Arbeitspunkte:**
+- AP1: Phasenkaskaden — resonante Verstärkung durch $n$-stufige $\varepsilon$-Modulation
+- AP2: Schwellenwert-Analyse — minimale $\Delta\varphi$-Amplitude für $\rho > 0$ bei kleiner Blase
+- AP3: Verbindung zu RT-54 (Kerr: Framedragging als $\hat{e}$-Rotation) — Drehimpuls als natürlicher Verstärker
+- AP4: Obere Schranke: Planck-Frequenz $\nu_{P,\mathrm{RFT}} = f_P/\pi$ als UV-Cutoff (RT-48)
+
+---
+
+## RT-69 — Warp-Laborsignatur: Experimentell testbare RFT-Vorhersage
+
+**Version:** 1.0 | **Datum:** Dezember 2026  
+**Status:** 🔄 Offen  
+**Vorgänger:** RT-43 AP4 (4 Signaturen), RT-56 (ε-Feld)
+
+**Zielsetzung:** RT-43 AP4 identifizierte 4 messbare Unterschiede zur Alcubierre-Metrik. Welche davon sind im Labor (nicht im Weltall) testbar?
+
+**4 Signaturen aus RT-43 AP4:**
+1. Winkelabhängigkeit der Energiedichte $\rho(\theta)$
+2. Kein $E^-$ (keine negative Energie) — direktes Messzeichen
+3. Selbst-Abschaltung $\propto 1/\gamma^2$ bei hoher Geschwindigkeit
+4. Kohärenzlänge $l_c \propto 1/\gamma^2$
+
+**Arbeitspunkte:**
+- AP1: Welche der 4 Signaturen ist mit heutiger Technologie messbar (Atom-Interferometrie, Laser)?
+- AP2: Minimale Blasengröße für Signalstärke > Rauschen
+- AP3: Verbindung zu LIGO/LISA: ε-Fluktuationen als Hintergrundsignal (RT-58/RT-60)
+
+---
+
+## RT-70 — Kerr-Warpblase: Rotierende Metrik als Warpquelle
+
+**Version:** 1.0 | **Datum:** Dezember 2026  
+**Status:** 🔄 Offen  
+**Vorgänger:** RT-43 (Warpmetrik), RT-54 (Kerr-ε)
+
+**Zielsetzung:** Kann die rotierende Kerr-Metrik (RT-54: $\varepsilon_\mathrm{Kerr} = 1 - r_S r/\Sigma$) als Grundlage für eine energieeffizientere Warpblase dienen?
+
+**Arbeitspunkte:**
+- AP1: $h_{\mu\nu}^\mathrm{Kerr-Warp} = h_{\mu\nu}^\mathrm{Kerr} \cdot \varepsilon(\Delta\varphi)$ — analytische Erweiterung
+- AP2: Frame-Dragging ($\hat{e}$-Rotation, RT-54) als intrinsischer Warpantrieb
+- AP3: Energiebedarf Kerr-Warp vs. Schwarzschild-Warp — Reduktion durch $J \neq 0$?
+- AP4: Verbindung zu RT-55 (Kerr-Newman): Ladung als zusätzlicher Freiheitsgrad
+
+---
+
+## RT-71 — Fibonacci-Epochen: Strukturbildung bei $\varepsilon_n = \cos^2(\pi/2\varphi^{n+2})$
+
+**Version:** 1.0 | **Datum:** Dezember 2026  
+**Status:** 🔄 Offen  
+**Vorgänger:** RT-61 (Goldener Schnitt, Fibonacci-Kaskade)
+
+**Zielsetzung:** Die Fibonacci-Kaskade $\Delta\varphi_n = \pi/\varphi^{n+2}$ definiert kosmische Epochenschwellen. Korrespondieren diese mit bekannten Phasenübergängen der Strukturbildung?
+
+| $n$ | $\varepsilon_n$ | Mögliche Entsprechung |
+|-----|----------------|----------------------|
+| 0 | 0.681 | Bewusstsein, goldener Schnitt (heute) |
+| 1 | 0.869 | Reionisation? Erste Sterne? |
+| 2 | 0.948 | CMB-Entkopplung? |
+| 3 | 0.980 | Nukleosynthese? |
+
+**Arbeitspunkte:**
+- AP1: Korrelation $\varepsilon_n$ mit kosmologischen Rotverschiebungen $z_n$
+- AP2: $\varepsilon(z) = \varepsilon_0 / (1+z)^\alpha$ — welches $\alpha$ passt zu Planck-Daten?
+- AP3: Falsifizierbar: Strukturbildungssignaturen bei $z$ entsprechend $\varepsilon_1 = 0.869$
+
+---
+
+## RT-72 — RFT-Zustandsgleichung $w$: Formale Herleitung aus Friedmann+$\varepsilon$
+
+**Version:** 1.0 | **Datum:** Dezember 2026  
+**Status:** 🔄 Offen  
+**Vorgänger:** RT-61 (Schätzung $w \approx -0.927$, DESI 1.6σ), RT-50 ($\Omega_\Lambda = \varepsilon_0$)
+
+**Zielsetzung:** RT-61 schätzte $w \approx -0.927$ mit $\beta \approx H_0$. Formale Ableitung aus den Feldgleichungen des $\varepsilon$-Feldes benötigt.
+
+**Arbeitspunkte:**
+- AP1: $\varepsilon$-Feld-Lagrangian aus RT-56 → Energie-Impuls-Tensor $T_{\mu\nu}^\varepsilon$
+- AP2: Friedmann-Gleichung mit $\varepsilon$-Quelle → $w(\varepsilon, \dot\varepsilon)$ exakt
+- AP3: $w_0$-$w_a$-Parametrisierung (Chevallier-Polarski): RFT-Vorhersage für DESI Full Survey
+- AP4: Verbindung zu $\beta$ — kann $\beta$ aus den Axiomen abgeleitet werden?
+
+**Falsifikation F-72-1:** $w_0$-$w_a$ aus RFT vs. DESI Full Survey 2026 (2–3 Jahre)
+
+---
+
+## RT-73 — Baryon-Asymmetrie aus $\delta_{CP}$-Doppelphase
+
+**Version:** 1.0 | **Datum:** Dezember 2026  
+**Status:** 🔄 Offen  
+**Vorgänger:** RT-63 (Spiegeluniversum), RT-64 (Zyklisches Universum), RT-51 ($\delta_{CP} = \Delta\varphi_0$)
+
+**Zielsetzung:** Die RFT erklärt Baryon-Asymmetrie durch alternierende $\delta_{CP}$-Vorzeichen ($+68.32°$ unser Universum, $-68.32°$ Spiegeluniversum). Kann die beobachtete Asymmetrie $\eta_B = n_B/n_\gamma \approx 6 \times 10^{-10}$ quantitativ aus $\delta_{CP}$ abgeleitet werden?
+
+**Arbeitspunkte:**
+- AP1: Sakharov-Bedingungen im RFT-Rahmen (CP-Verletzung = $\phi_t \neq 0$ auf $S^2$)
+- AP2: $\eta_B \propto \sin(\delta_{CP})$ — numerische Schätzung
+- AP3: Verbindung zu RT-52 (Brannen-Phase) und Neutrino-Leptogenese
+- AP4: Falsifikation F-73-1: $\eta_B$ und $\delta_{CP}$ müssen konsistent sein (LHCb Run 3)
+
+---
+
+## RT-74 — $g$-Faktor aus $SU(2)$-Zeitstruktur
+
+**Version:** 1.0 | **Datum:** Dezember 2026  
+**Status:** 🔄 Offen  
+**Vorgänger:** RT-59 (Spin = zweite Zeitdimension, $SU(2)_{Spin} \equiv SU(2)_{Zeit}$), RT-49 ($g=2$ aus $SU(2)$)
+
+**Zielsetzung:** RT-59 identifizierte Spin als zweite Zeitdimension auf $S^2$. RT-49 leitete $g=2$ aus $SU(2)$ ab. Folgt $g=2$ exakt und zwingend aus der geometrischen Zeitstruktur?
+
+**Arbeitspunkte:**
+- AP1: $g = 2$ aus $SU(2)$-Halbwinkel-Eigenschaft der $S^2$-Zeitkoordinate (RT-59 AP2)
+- AP2: QED-Korrektur $g = 2(1 + \alpha/2\pi + \ldots)$ — wie verhält sich die RFT?
+- AP3: Ist $g-2$ eine Korrektur der $B_\mathrm{grav}$-Brücke oder eines Loops?
+- AP4: Falsifikation: $g_e = 2.00231930436$ — mit welcher Genauigkeit liefert die RFT diesen Wert?
+
+---
+
+## RT-75 — Hawking-Temperatur aus $\delta\hat\varepsilon$-Tunneling
+
+**Version:** 1.0 | **Datum:** Dezember 2026  
+**Status:** 🔄 Offen  
+**Vorgänger:** RT-57 (Quantengravitation, $\hat\varepsilon = \varepsilon_0 + \delta\hat\varepsilon$)
+
+**Zielsetzung:** RT-57 beschrieb Hawking-Strahlung als $\delta\hat\varepsilon$-Tunneling durch den Horizont. Formale Ableitung der Hawking-Temperatur $T_H = \hbar c^3/(8\pi G M k_B)$ aus dem RFT-Quantisierungsrahmen.
+
+**Arbeitspunkte:**
+- AP1: Tunnelwahrscheinlichkeit $P \propto e^{-S_\mathrm{Euklid}}$ für $\delta\hat\varepsilon$ am Horizont
+- AP2: Thermisches Spektrum: $\langle\delta\hat\varepsilon^2\rangle \propto T_H$ aus der Zustandsdichte
+- AP3: Verbindung zu $S_{BH} = k_B A/(4\ell_P^2)$ — Konsistenzcheck Thermodynamik 1. Hauptsatz
+- AP4: Information: Trägt $\delta\hat\varepsilon$-Tunneling $\Delta\varphi_\mathrm{rest}$ aus dem SL heraus? (RT-66)
+
+---
+
+## RT-76 — Präzisionstest: $\mathrm{Im}[z_t]^2 = \Omega_m + \Omega_r$
+
+**Version:** 1.0 | **Datum:** Dezember 2026  
+**Status:** 🔄 Offen  
+**Vorgänger:** RT-62 (Re/Im-Zerlegung, $1.0\sigma$ konsistent), RT-59 (Zeit geometrisch)
+
+**Zielsetzung:** Die Vorhersage $\mathrm{Im}[z_t]^2 = 1 - \Omega_\Lambda = 0.3153$ vs. $\Omega_m + \Omega_r = 0.3090 \pm 0.0062$ (Planck 2018) mit aktuellen Daten präzisieren.
+
+**Arbeitspunkte:**
+- AP1: Kombination Planck 2018 + DESI DR1 + BAO → $\Omega_m$ auf <0.5%
+- AP2: $\Omega_\nu$ (Neutrino-Massenbeitrag) einbeziehen — RT-52 (Neutrino-Massenhierarchie)
+- AP3: Zeitentwicklung: Wenn $\varepsilon(t)$ evoliert, evoliert auch $\mathrm{Im}[z_t]^2$ — DESI-Konsistenz
+- AP4: Euclid-Vorhersage: $\Omega_m$ auf <0.2% → Test der Vorhersage auf $>2\sigma$
+
+**Falsifikation F-76-1:** $|\mathrm{Im}[z_t]^2 - (\Omega_m+\Omega_r)| > 2\sigma$ bei Euclid-Präzision
+
+---
