@@ -2906,7 +2906,7 @@ Das finale SL entsteht, wenn die letzte Materie $\varepsilon = 0$ erreicht — w
 ## RT-79 — Vollständiges RFT-QFT-Framework: $\alpha$ aus B₃, Renormierung, Lamb-Verschiebung
 
 **Version:** 1.0 | **Datum:** Dezember 2026  
-**Status:** 🔄 Offen  
+**Status:** ✅ Abgeschlossen (Dez 2026) — AP1 ✅ AP2 ✅ AP3 ✅ AP4 ✅  
 **Vorgänger:** RT-78 (QED-Korrekturen), RT-52 (B₃-Yukawa), RT-49 (Dirac+Cl(1,3))
 
 **Zielsetzung:** Vollständige QFT aus RFT-Rahmen: Ableitung von $\alpha = 1/137.036$ aus B₃ + $\varepsilon_0$, Renormierung des $\varepsilon$-Feldes, Lamb-Verschiebung, Höhere Schleifenkorrekturen.
