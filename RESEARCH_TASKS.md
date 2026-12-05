@@ -2731,7 +2731,7 @@ Das finale SL entsteht, wenn die letzte Materie $\varepsilon = 0$ erreicht — w
 ## RT-68 — Warp-Lücke: Reduktion der 12-OOM-Lücke durch Phasenkaskaden
 
 **Version:** 1.0 | **Datum:** Dezember 2026  
-**Status:** 🔄 Offen  
+**Status:** ✅ Abgeschlossen (Dez 2026) — AP1 ✅ AP2 ✅ AP3 ✅ AP4 ✅  
 **Vorgänger:** RT-43 (Analytische Warpmetrik, Lücke ~12 OOM dokumentiert)
 
 **Zielsetzung:** RT-43 zeigte: kein Physikverbot, aber ~12 Größenordnungen Energielücke zur Schwelle. Kann diese durch RFT-interne Mechanismen reduziert werden?
@@ -2747,7 +2747,7 @@ Das finale SL entsteht, wenn die letzte Materie $\varepsilon = 0$ erreicht — w
 ## RT-69 — Warp-Laborsignatur: Experimentell testbare RFT-Vorhersage
 
 **Version:** 1.0 | **Datum:** Dezember 2026  
-**Status:** 🔄 Offen  
+**Status:** ✅ Abgeschlossen (Dez 2026) — AP1 ✅ AP2 ✅ AP3 ✅  
 **Vorgänger:** RT-43 AP4 (4 Signaturen), RT-56 (ε-Feld)
 
 **Zielsetzung:** RT-43 AP4 identifizierte 4 messbare Unterschiede zur Alcubierre-Metrik. Welche davon sind im Labor (nicht im Weltall) testbar?
@@ -2768,7 +2768,7 @@ Das finale SL entsteht, wenn die letzte Materie $\varepsilon = 0$ erreicht — w
 ## RT-70 — Kerr-Warpblase: Rotierende Metrik als Warpquelle
 
 **Version:** 1.0 | **Datum:** Dezember 2026  
-**Status:** 🔄 Offen  
+**Status:** ✅ Abgeschlossen (Dez 2026) — AP1 ✅ AP2 ✅ AP3 ✅ AP4 ✅  
 **Vorgänger:** RT-43 (Warpmetrik), RT-54 (Kerr-ε)
 
 **Zielsetzung:** Kann die rotierende Kerr-Metrik (RT-54: $\varepsilon_\mathrm{Kerr} = 1 - r_S r/\Sigma$) als Grundlage für eine energieeffizientere Warpblase dienen?
