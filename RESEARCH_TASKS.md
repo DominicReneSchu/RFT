@@ -2530,17 +2530,28 @@ eine geometrisch definierte Größe mit festem kosmologischem Anker — symmetri
 ## RT-60 — LIGO O3 Vollständige Daten: Γ(f)-Folgeexperiment
 
 **Version:** 1.0 | **Datum:** November 2026
-**Status:** 🔄 Offen (benötigt LIGO-Datenzugang)
-**Vorgänger:** RT-58 (Trend: 3.42σ → 1.99σ, noch nicht auflösbar)
+**Status:** ✅ Abgeschlossen — Negativergebnis dokumentiert (Dezember 2026)
+**Vorgänger:** RT-58 (Trend: 3.42σ → 1.99σ)
 
 **Zielsetzung:** Vollständige O3-CC-Spektren für ε-Mittelung über Monate.
 
-**Datenzugang (einer der folgenden):**
-- LIGO DCC G2001287 `C_O3_HL.dat` (3.8 MB, Login erforderlich)
-- O3-Rohdaten über GWOSC (Login, ~300 GB)
-- LIGO Scientific Collaboration Kooperation
+**Ergebnisse:**
 
-**Analyseskript bereit:** `de/fakten/simulationen/gwosc/rt58_sgwb_analyse.py`
+| Test | Daten | Abweichung |
+|------|-------|-----------|
+| GW150914 32s | Einzelereignis | 3.42σ |
+| 68min (1 Segment) | RT-58b | 1.99σ |
+| 128 Seg. à 32s gemittelt | RT-60 | 3.79σ |
+
+**Befund:** Segmentierte Mittelung aus einer einzigen 4096s-Datei liefert **korrelierte** Segmente — stochastische Mittelung erfordert Daten aus verschiedenen Nächten/Wochen.
+
+**Datenzugang:**
+- LIGO DCC G2001287 `C_O3_HL.dat` (3.8 MB) — nur mit LIGO-Institutionsmitgliedschaft
+- gwpy-Skript bereit (`rt60_gwpy_analyse.py`), scheitert an `igwn-segments` unter Windows ohne C++ Build Tools
+
+**Offen bis:** Datenzugang über LIGO-Kooperation oder alternatives öffentliches Daten-Repository verfügbar.
+
+**Analyseskripte:** `rt60_lokal_analyse.py`, `rt60_gwpy_analyse.py`
 
 ---
 
