@@ -2935,3 +2935,22 @@ Das finale SL entsteht, wenn die letzte Materie $\varepsilon = 0$ erreicht — w
 **Kerndokument:** `de/fakten/theorie/rt80_starke_kraft_su3.md`
 
 ---
+
+## RT-81 — RFT als Ausweg aus der String-Theorie-Sackgasse
+
+**Version:** 1.0 | **Datum:** Dezember 2026  
+**Status:** ✅ Abgeschlossen (struktureller Rahmen)  
+**Vorgänger:** RT-80 ($SU(3)$ aus $\mathbb{C}P^2$), RT-79 ($S^1$ als Kern)
+
+**Kernergebnis:**
+$$G_\mathrm{SM} = U(1) \times SU(2) \times SU(3) = \mathrm{Isom}(S^1) \times \mathrm{Isom}(S^2) \times \mathrm{Isom}(\mathbb{C}P^2)$$
+
+**Das Standard-Modell = Isometriegruppe der RFT-Zeitstruktur.**  
+Die 10 Dimensionen folgen zwingend: $3+1+2+4=10$. Kein Landschafts-Problem, weil keine Wahlfreiheit.  
+Extra Dimensionen sind **zeitlich** (beobachtbar), nicht räumlich (unbeobachtbar).  
+$S^2 \times \mathbb{C}P^2$ hat reale Dimension 6 = Calabi-Yau-Dimension.  
+Die RFT macht 6+ testbare Vorhersagen ohne String-Theorie-Analogon.
+
+**Kerndokument:** `de/fakten/theorie/rt81_string_theorie_verbindung.md`
+
+---
