@@ -60,12 +60,26 @@
 		19~orders of magnitude in energy and are independently falsifiable.
 		All derivations, source codes, and data are openly available at
 		\url{https://github.com/DominicReneSchu/RFT}.
+
+		\textbf{Extensions November--December 2026:}
+		Geometric analysis of the complex time coordinate
+		$z_t = e^{i\Delta\varphi/2} \in S^1$ shows that the Standard
+		Model gauge group follows necessarily from the time structure:
+		$G_{\rm SM} = U(1)\times SU(2)\times SU(3)
+		= \mathrm{Isom}(S^1)\times\mathrm{Isom}(S^2)\times\mathrm{Isom}(\mathbb{C}P^2)$,
+		with total dimension $3+1+2+4=10$ (identical to string theory,
+		but with temporal interpretation). The $g$-factor~$= 2$ follows
+		from the $4\pi$-period argument; the dark energy equation of state
+		$w_0 \approx -0.865$ is consistent with DESI-DR1 ($0.47\sigma$);
+		and $\Omega_m + \Omega_r = \mathrm{Im}[z_t]^2 = 0.3188$
+		is consistent with Planck-2018 at $0.47\sigma$.
 	\end{abstract}
 	
 	\noindent\textbf{Keywords:} resonance, field theory,
 	coupling operator, axiomatics, Monte Carlo simulation,
 	FLRW cosmology, Giant Dipole Resonance, transmutation,
-	empirical validation, open science
+	empirical validation, Standard Model gauge group,
+	string theory connection, open science
 	
 	\medskip
 	
@@ -108,8 +122,21 @@
 	discusses the comparison with established theories.
 	Section~6 presents two falsifiable experimental proposals.
 	Section~7 identifies open questions. Section~8 summarizes.
-	
-	
+
+	\textbf{State of December 2026:}
+	Recent results (RT-71--81) connect RFT with the Standard Model
+	and string theory. The geometric time structure
+	$z_t = e^{i\Delta\varphi/2} \in S^1$ yields the Standard Model
+	gauge group necessarily:
+	$G_{\rm SM} = \mathrm{Isom}(S^1\times S^2\times\mathbb{C}P^2)$,
+	with total dimension $3+1+2+4=10$ (coinciding with string theory,
+	but with temporal rather than spatial interpretation of the extra
+	dimensions). The $g$-factor~$= 2$ follows exactly from the
+	$4\pi$-period of $S^1$. The prediction for the dark energy
+	equation of state $w_0 \approx -0.865$ is consistent with
+	DESI-DR1 ($w_0 = -0.838\pm0.057$, $0.47\sigma$)~\cite{desi2024}.
+
+
 	%% ============================================================
 	\section{Axiomatic Foundations}
 	%% ============================================================
@@ -309,7 +336,7 @@
 	
 	\begin{table}[ht]
 		\centering
-		\caption{Current axiom status of RFT (August 2026).}
+		\caption{Current axiom status of RFT (December 2026).}
 		\label{tab:axiom_status}
 		\begin{tabular}{lll}
 			\hline
@@ -1077,8 +1104,31 @@
 	$\Lambda$CDM model, not the full Boltzmann solver.
 	The key statement is the \textit{relative} improvement
 	through the $\eta$-correction.
-	
-	
+
+	\medskip
+	\begin{center}
+		\small
+		\begin{tabular}{lll}
+			\hline
+			\textbf{Aspect}
+			& \textbf{String theory}
+			& \textbf{RFT} \\
+			\hline
+			Extra dimensions & Spatial (compactified)
+			& Temporal (observable) \\
+			Dimension & 10 (superstring)
+			& $3+1+2+4=10$ \\
+			Gauge group & From compactification
+			& $G_{\rm SM}=\mathrm{Isom}(\mathcal{M}_t)$ \\
+			SUSY & Required
+			& Not needed \\
+			DESI $w_0$ & No prediction
+			& $-0.865$ ($0.47\sigma$; RT-72) \\
+			\hline
+		\end{tabular}
+	\end{center}
+
+
 	%% ============================================================
 	\section{Experimental Predictions}
 	\label{sec:experimente}
@@ -1499,30 +1549,26 @@
 	\subsection{Open Questions}
 	%% ============================================================
 
-	
 	\begin{enumerate}
-		\item \textbf{Determination of $\varepsilon$ in further domains:}
-		Ab-initio derivation from system geometry in non-harmonic systems.
-		
-		\item \textbf{Resonance reactor:}
-		Parameter study of $d$ and $k$ for $Q > 1$.
-		
-		\item \textbf{CMB:}
-		Full $\ell$-range with
-		\textsc{camb}/\textsc{class} (RT-05).
-		
-		\item \textbf{Independent $\eta$ estimators (RT-07):}
-		Energy transfer rate, mutual information, and phase locking value
-		as alternatives to the Pearson estimator — independent of
-		$\cos^2(\Delta\varphi/2)$ — to strengthen falsifiability.
-		
-		\item \textbf{$\hat{H}_{\mathrm{res}}$:}
-		Construct the resonance Hamiltonian~(\ref{eq:h_res})
-		for specific systems.
-		
-		\item \textbf{$\kappa$ in SI units (RT-04):}
-		FLRW solver with $\kappa = 8\pi G/c^4$ and Planck-2018 parameters.
-		
+		\item \textbf{Complete RFT-QFT framework (RT-79):}
+		Path integral over $S^1\times S^2\times\mathbb{C}P^2$;
+		derivation of $\alpha = 1/137$ from B$_3$-Yukawa coupling and renormalization.
+
+		\item \textbf{Determination of $\beta$ from the axioms:}
+		The parameter $\beta/H_0 \approx 1.07$ in the equation of state
+		$w_0$ (RT-72) should be derivable from the RFT axioms.
+
+		\item \textbf{QED loop corrections (RT-78):}
+		Higher orders $(\alpha/\pi)^n$ from topology factors of $S^1\times S^2$.
+
+		\item \textbf{Experimental falsification (priority):}
+		Am-241 at ELI-NP (RT-03);
+		${}^{87}$Rb BEC center-of-mass shift (RT-12/13);
+		DESI Full Survey ($w_0$, RT-72); Euclid ($\Omega_\Lambda$, RT-61).
+
+		\item \textbf{CMB with Boltzmann solver:}
+		Full $\ell$-range with \textsc{camb}/\textsc{class} (RT-05).
+
 		\item \textbf{Further domains:}
 		Acoustics, biology, network theory.
 	\end{enumerate}
@@ -1586,7 +1632,25 @@
 	RFT is thus experimentally testable from two independent
 	domains -- nuclear physics ($10^7$~eV) and quantum
 	mechanics ($10^{-12}$~eV).
-	
+
+	\textbf{Theoretical extensions (Nov.--Dec.~2026):}
+	The time structure $z_t = e^{i\Delta\varphi/2} \in S^1$
+	connects a broad spectrum of phenomena geometrically:
+	the $g$-factor~$= 2$ follows from the ratio $4\pi/2\pi$
+	(spinorial period of $S^1$); the Schwinger correction
+	$a_e = \alpha/(2\pi)$ corresponds to the inverse circumference
+	of $S^1$~\cite{schwinger1948}; the Hawking temperature
+	$T_H = \hbar c^3/(8\pi GMk_B)$ follows from the Euclidean
+	period of $S^1$. The Standard Model gauge group
+	$G_{\rm SM} = \mathrm{Isom}(S^1\times S^2\times\mathbb{C}P^2)$
+	emerges from the isometry group of the RFT time structure;
+	the total dimension $3+1+2+4=10$ coincides with string theory,
+	but with temporal rather than spatial interpretation of the
+	extra dimensions. The Euclid measurement~2026+ and
+	DESI Full Survey~2026 can falsify or confirm the predictions
+	$w_0 \approx -0.865$ (RT-72) and
+	$\Omega_\Lambda = \cos^2(\pi/2\varphi^2) \approx 0.681$ (RT-61).
+
 	All derivations, source codes, simulations, and data
 	are fully openly available.
 	
@@ -1632,7 +1696,7 @@
 		\url{https://opendata.cern.ch}
 		
 		\bibitem{rftrepo}
-		Schu D-R 2025/2026
+		Schu D-R 2026
 		\textit{Resonance Field Theory: Axiomatics,
 			Source Code, and Empirical Validation},
 		\url{https://github.com/DominicReneSchu/RFT}
@@ -1695,6 +1759,16 @@
 		\textit{Search for new physics in dielectron final states},
 		CMS Physics Analysis Summary CMS-PAS-EXO-19-019,
 		\url{https://cds.cern.ch/record/2684757}
+
+		\bibitem{desi2024}
+		DESI Collaboration 2024
+		\textit{DESI 2024 VI: Cosmological Constraints from the
+			Measurements of Baryon Acoustic Oscillations},
+		arXiv:2404.03002
+
+		\bibitem{schwinger1948}
+		Schwinger J 1948
+		\textit{Phys.\ Rev.}\ \textbf{73} 416
 		
 	\end{thebibliography}
 	
