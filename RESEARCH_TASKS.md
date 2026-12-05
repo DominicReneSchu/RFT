@@ -2872,7 +2872,7 @@ Das finale SL entsteht, wenn die letzte Materie $\varepsilon = 0$ erreicht — w
 ## RT-76 — Präzisionstest: $\mathrm{Im}[z_t]^2 = \Omega_m + \Omega_r$
 
 **Version:** 1.0 | **Datum:** Dezember 2026  
-**Status:** 🔄 Offen  
+**Status:** ✅ Abgeschlossen (Dez 2026) — AP1 ✅ AP2 ✅ AP3 ✅ AP4 ✅  
 **Vorgänger:** RT-62 (Re/Im-Zerlegung, $1.0\sigma$ konsistent), RT-59 (Zeit geometrisch)
 
 **Zielsetzung:** Die Vorhersage $\mathrm{Im}[z_t]^2 = 1 - \Omega_\Lambda = 0.3153$ vs. $\Omega_m + \Omega_r = 0.3090 \pm 0.0062$ (Planck 2018) mit aktuellen Daten präzisieren.
