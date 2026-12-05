@@ -2365,7 +2365,7 @@ Ehrlichster Ausgang: **Die RFT liefert die richtige Struktur (Γ_RFT mit geometr
 
 **Version:** 1.0 – Entwurf
 **Datum:** November 2026
-**Status:** 🔄 Offen — AP1 📋 AP2 📋 AP3 📋 AP4 📋
+**Status:** ✅ Abgeschlossen (Nov 2026) — AP1 ✅ AP2 ✅ AP3 ✅ AP4 ✅
 **Vorgänger:** RT-47 (Koide Q=2/3), RT-51 (Yukawa-Matrix vollständig)
 
 **Zielsetzung:** Der Brannen-Phasenwinkel θ ≈ 132.7323° bestimmt die Leptonmassenhierarchie.
@@ -2509,7 +2509,7 @@ Kerndokument: `de/fakten/theorie/rt57_quantengravitation_epsilon.md`
 ## RT-59 — Zeit als geometrische Ursprungsgröße: Mehrdimensionalität und kosmologischer Anker
 
 **Version:** 1.0 | **Datum:** November 2026
-**Status:** 🔄 Offen
+**Status:** ✅ Abgeschlossen (Nov 2026) — AP1 ✅ AP2 ✅ AP3 ✅ AP4 ✅ AP5 ✅
 **Vorgänger:** RT-48 (Γ_RFT), RT-50 (Ω_Λ), RT-56 (allgemeine Raumzeit), RT-58 (LIGO-Test)
 
 **Kernthese:**
