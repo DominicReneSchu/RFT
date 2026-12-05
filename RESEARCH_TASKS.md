@@ -2840,7 +2840,7 @@ Das finale SL entsteht, wenn die letzte Materie $\varepsilon = 0$ erreicht — w
 ## RT-74 — $g$-Faktor aus $SU(2)$-Zeitstruktur
 
 **Version:** 1.0 | **Datum:** Dezember 2026  
-**Status:** 🔄 Offen  
+**Status:** ✅ Abgeschlossen (Dez 2026) — AP1 ✅ AP2 ✅ AP3 ✅ AP4 ✅  
 **Vorgänger:** RT-59 (Spin = zweite Zeitdimension, $SU(2)_{Spin} \equiv SU(2)_{Zeit}$), RT-49 ($g=2$ aus $SU(2)$)
 
 **Zielsetzung:** RT-59 identifizierte Spin als zweite Zeitdimension auf $S^2$. RT-49 leitete $g=2$ aus $SU(2)$ ab. Folgt $g=2$ exakt und zwingend aus der geometrischen Zeitstruktur?
@@ -2884,5 +2884,21 @@ Das finale SL entsteht, wenn die letzte Materie $\varepsilon = 0$ erreicht — w
 - AP4: Euclid-Vorhersage: $\Omega_m$ auf <0.2% → Test der Vorhersage auf $>2\sigma$
 
 **Falsifikation F-76-1:** $|\mathrm{Im}[z_t]^2 - (\Omega_m+\Omega_r)| > 2\sigma$ bei Euclid-Präzision
+
+---
+
+## RT-78 — QED-Korrekturen aus RFT: $a_e = \alpha/2\pi$ aus Quantenschleifen
+
+**Version:** 1.0 | **Datum:** Dezember 2026  
+**Status:** 🔄 Offen  
+**Vorgänger:** RT-74 ($g=2$ tree-level), RT-49 (Dirac+Cl(1,3))
+
+**Zielsetzung:** Der tree-level Wert $g=2$ (RT-74) braucht QED-Schleifenkorrekturen $a_e = \alpha/2\pi + \ldots$ Das erfordert das vollständige RFT-Quantenfeldtheorie-Framework.
+
+**Arbeitspunkte:**
+- AP1: Einschleifen-Selbstenergie des Elektrons im RFT-$\varepsilon$-Feld
+- AP2: Vertex-Korrektur und Anomales magnetisches Moment
+- AP3: Verbindung $\alpha = e^2/(4\pi\varepsilon_0 \hbar c)$ zur RFT-Feinstruktur
+- AP4: Vorhersage: $a_e^\mathrm{RFT} = \alpha/2\pi + \ldots$ (exakt wie QED?)
 
 ---
