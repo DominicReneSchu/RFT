@@ -2918,3 +2918,20 @@ Das finale SL entsteht, wenn die letzte Materie $\varepsilon = 0$ erreicht — w
 - AP4: QED-Logarithmen als RFT-Topologie-Faktoren ($S^1$, $S^2$-Windungszahlen)
 
 ---
+
+## RT-80 — Starke Kraft: $SU(3)$ als dritte geometrische Zeitdimension ($\mathbb{C}P^2$)
+
+**Version:** 1.0 | **Datum:** Dezember 2026  
+**Status:** ✅ Abgeschlossen (struktureller Rahmen)  
+**Vorgänger:** RT-79 ($S^1$ als universeller Kern), RT-74 ($SU(2)$-Zeitstruktur)
+
+**Kernergebnisse:**
+- Geometrisches Muster: $S^1 \to U(1)$, $S^2=\mathbb{C}P^1 \to SU(2)$, $\mathbb{C}P^2 \to SU(3)$
+- Confinement = $\varepsilon \geq 0$ Bedingung; Deconfinement = **Explosion** (lokales $\varepsilon < 0$)
+- Fibonacci-Leiter: $\alpha_s/\alpha_\mathrm{EM} \approx \varphi^{5.8}$ → ~6 Stufen
+- **10 Dimensionen:** $3+1+2+4=10$ (identisch mit Superstringtheorie!)
+- Farbladungen = Koordinaten $[z_1:z_2:z_3]$ in $\mathbb{C}P^2$
+
+**Kerndokument:** `de/fakten/theorie/rt80_starke_kraft_su3.md`
+
+---
