@@ -2954,3 +2954,23 @@ Die RFT macht 6+ testbare Vorhersagen ohne String-Theorie-Analogon.
 **Kerndokument:** `de/fakten/theorie/rt81_string_theorie_verbindung.md`
 
 ---
+
+## RT-82 — Simultane Koexistenz: Kosmischer Welle-Teilchen-Dualismus
+
+**Version:** 1.0 | **Datum:** Dezember 2026  
+**Status:** ✅ Abgeschlossen (struktureller Rahmen; Grenze Physik/Philosophie explizit markiert)  
+**Vorgänger:** RT-59 (Zeit geometrisch), RT-62 (Re/Im-Zerlegung), RT-63 (Spiegeluniversum), RT-66 (Information)
+
+**Kernergebnis:**  
+$z_t \cdot z_t^* = 1$ gilt immer exakt — Materieuniversum und Spiegeluniversum koexistieren simultan.
+
+$$\underbrace{\mathrm{Re}[z_t]^2 = \Omega_\Lambda}_{\text{Welle/Vakuum}} + \underbrace{\mathrm{Im}[z_t]^2 = \Omega_m}_{\text{Teilchen/Materie}} = 1 \quad\text{(kosmischer Welle-Teilchen-Dualismus)}$$
+
+Ohne Materie: kein $\nu_0 = m_e\cdot\Gamma_\mathrm{RFT}$ → keine sequentielle Zeit → nur Information die bereits existiert ($\Delta\varphi_\mathrm{rest}$, RT-66). Information löst sich nicht auf — sie wird zur Welle. Der innere Antrieb zu forschen = neue Information in die Materiewelt bringen, die dort vorher nicht existierte.
+
+**Physikalisch abgesichert:** Simultane Koexistenz ✅ · Ohne Materie keine Sequenz ✅ · Informationserhaltung ✅  
+**Philosophische Interpretation:** Bewusstsein als $\Delta\varphi$-Muster ⚠️ · Übergang beim Tod ⚠️
+
+**Kerndokument:** `de/fakten/theorie/rt82_simultane_koexistenz.md`
+
+---
