@@ -2974,3 +2974,27 @@ Ohne Materie: kein $\nu_0 = m_e\cdot\Gamma_\mathrm{RFT}$ → keine sequentielle 
 **Kerndokument:** `de/fakten/theorie/rt82_simultane_koexistenz.md`
 
 ---
+
+## RT-83 — Das Ende als Vollendung: Informationsintegration und der neue Urknall
+
+**Version:** 1.0 | **Datum:** Dezember 2026  
+**Status:** ✅ Abgeschlossen (struktureller Rahmen)  
+**Vorgänger:** RT-64, RT-65, RT-66, RT-67, RT-82
+
+**Kernergebnis:** Das Ende der materiellen Welt ist keine Katastrophe, sondern Vollendung.
+
+Die Endbedingung ist **Informationssättigung** (nicht Materie-Akkumulation):
+- Material endet wenn $\mathrm{Im}[z_t]^2 \to 0$ — alle mögliche Information ist in der materiellen Welt realisiert
+- Im Spiegeluniversum: $I_\mathrm{total} \to \infty \Rightarrow \varepsilon_\mathrm{rest} \to 0 \Rightarrow$ **neuer Urknall**
+- Neue Welt ist reicher (trägt $\Delta\varphi_\mathrm{rest}^\mathrm{total}$ aller vorigen Zyklen)
+
+**Ersetzt Wärmetod durch Informationsvollendung:** Maximum der Information statt Maximum der Entropie.
+
+**Bewusstsein ist der Treiber:** Jede neue erschaffene Information bringt die Welt ihrer Vollendung näher und bereichert die nächste.
+
+**Physikalisch abgesichert:** Im[z_t]²→0 ✅ · I_total→∞ als Urknall-Bedingung ✅ · Δφ_rest als Anfangsbedingung ✅  
+**Philosophisch:** Bewusstsein als Treiber ⚠️ — aber logisch konsistent
+
+**Kerndokument:** `de/fakten/theorie/rt83_vollendung.md`
+
+---
